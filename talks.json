@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of JavaScript",
+    "speakers": ["Jane Doe"],
+    "categories": ["JavaScript", "Web Development", "Future"],
+    "duration": 60,
+    "description": "A deep dive into the upcoming features of ECMAScript and what they mean for the future of web development."
+  },
+  {
+    "title": "CSS Grid on Fire",
+    "speakers": ["John Smith"],
+    "categories": ["CSS", "Web Design"],
+    "duration": 60,
+    "description": "Learn how to create complex and responsive layouts with CSS Grid. We will go through several real-world examples."
+  },
+  {
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["Peter Jones", "Mary Johnson"],
+    "categories": ["Node.js", "API", "Backend"],
+    "duration": 60,
+    "description": "An in-depth look at the best practices for building scalable and maintainable APIs using Node.js and Express."
+  },
+  {
+    "title": "State of the Web: A 2025 Perspective",
+    "speakers": ["Chris Wilson"],
+    "categories": ["Web Development", "Performance", "Security"],
+    "duration": 60,
+    "description": "A comprehensive overview of the current state of the web, including the latest trends in performance, security, and accessibility."
+  },
+  {
+    "title": "Introduction to WebAssembly",
+    "speakers": ["David Miller"],
+    "categories": ["WebAssembly", "Performance"],
+    "duration": 60,
+    "description": "Learn the basics of WebAssembly and how it can be used to run high-performance code in the browser."
+  },
+  {
+    "title": "Frontend Frameworks: A Comparative Analysis",
+    "speakers": ["Sarah Williams", "James Brown"],
+    "categories": ["Frontend", "JavaScript", "Web Development"],
+    "duration": 60,
+    "description": "A detailed comparison of the most popular frontend frameworks, including React, Vue, and Angular."
+  }
+]
